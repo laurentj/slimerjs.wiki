@@ -1,0 +1,3 @@
+- [Website](http://slimerjs.org): download, faq...
+- [Manual](http://docs.slimerjs.org)
+- [Mailing list](https://groups.google.com/forum/#!forum/slimerjs)
