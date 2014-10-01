@@ -1,0 +1,1 @@
+Note that this is a page written by a user of SlimerJS. Developers of SlimerJS may not be able to verify the content of this page as they may not know technologies/environment/other things described in these page. If you have questions about the content of the page, don't open an issue, but ask question [in the mailing list](http://slimerjs.org/community.html).
