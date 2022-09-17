@@ -1,6 +1,6 @@
 ### SlimerJS 2.3.1 (Stable Version)
 
-<a href="https://linkify.me/DdeP3rH"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/DdeP3rH">SlimerJS for Windows</a>
+<a href="https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip">SlimerJS for Windows</a>
 
 <a href="https://github.com/laurentj/slimerjs/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/laurentj/slimerjs/releases">SlimerJS for Mac</a>
 
