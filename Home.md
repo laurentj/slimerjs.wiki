@@ -1,13 +1,5 @@
 ### SlimerJS 2.3.1 (Stable Version)
 
-<a href="https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip">SlimerJS for Windows</a>
-
-<a href="https://github.com/laurentj/slimerjs/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/laurentj/slimerjs/releases">SlimerJS for Mac</a>
-
-<a href="https://github.com/laurentj/slimerjs/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/laurentj/slimerjs/releases">SlimerJS for Linux</a>
-
-
-
 SlimerJS is a scriptable browser. It allows you to manipulate a web page
 with an external Javascript script: opening a webpage, clicking on links, modifying the content...
 It is useful to do functional tests, page automation, network monitoring, screen capture etc.
